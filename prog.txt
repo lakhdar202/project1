@@ -21,4 +21,5 @@
 - [x] Interface Cuisine
 - [x] Optimisation
 - [x] Déploiement Vercel (Build Verified & Ready)
+- [x] Module de Test E2E Multi-Variantes (/showcase)
 

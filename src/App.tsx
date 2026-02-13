@@ -7,6 +7,7 @@ import { CustomizerModal } from './components/CustomizerModal';
 import { useCartStore } from './store/cartStore';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import { KitchenDashboard } from './components/KitchenDashboard';
+import ViteFaitShowcase from './components/ViteFaitShowcase';
 import { Helmet } from 'react-helmet-async';
 
 interface Dish {
@@ -88,6 +89,7 @@ function App() {
       <Routes>
         <Route path="/" element={<HomePage />} />
         <Route path="/kitchen" element={<KitchenDashboard />} />
+        <Route path="/showcase" element={<ViteFaitShowcase />} />
       </Routes>
     </BrowserRouter>
   );
