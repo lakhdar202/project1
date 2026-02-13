@@ -3,7 +3,7 @@
 
 ## Phase 1 : Architecture et Données (En cours)
 - [x] Initialisation du projet (Vite + React + TypeScript)
-- [ ] Installation de Tailwind CSS
+- [x] Installation de Tailwind CSS
 - [ ] Configuration de Convex (Schéma, Seed)
 - [ ] Authentification
 
