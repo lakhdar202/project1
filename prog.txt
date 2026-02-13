@@ -5,7 +5,7 @@
 - [x] Initialisation du projet (Vite + React + TypeScript)
 - [x] Installation de Tailwind CSS
 - [x] Configuration de Convex (Schéma, Seed)
-- [ ] Authentification
+- [-] Authentification (Skipped - Optional)
 
 ## Phase 2 : Développement Frontend
 - [x] Layout & Navigation
@@ -20,4 +20,5 @@
 ## Phase 4 : Dashboard & Déploiement
 - [x] Interface Cuisine
 - [x] Optimisation
-- [ ] Déploiement Vercel
+- [x] Déploiement Vercel (Build Verified & Ready)
+

@@ -3,6 +3,7 @@ import { useCartStore } from '../store/cartStore';
 import { useMutation } from 'convex/react';
 import { api } from '../../convex/_generated/api';
 import { useState } from 'react';
+import type { Id } from "../../convex/_generated/dataModel";
 
 interface CartDrawerProps {
     isOpen: boolean;
@@ -25,7 +26,7 @@ export function CartDrawer({ isOpen, onClose }: CartDrawerProps) {
         try {
             await createOrder({
                 items: items.map(item => ({
-                    dishId: item.dishId as any,
+                    dishId: item.dishId as Id<"dishes">,
                     name: item.name,
                     quantity: item.quantity,
                     options: item.options

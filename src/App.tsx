@@ -21,7 +21,7 @@ interface Dish {
 
 function HomePage() {
   const dishes = useQuery(api.dishes.get) as Dish[] | undefined;
-  const [selectedDish, setSelectedDish] = useState<any>(null);
+  const [selectedDish, setSelectedDish] = useState<Dish | null>(null);
   const addItem = useCartStore((state) => state.addItem);
 
   const handleCustomization = (options: string[], finalPrice: number) => {
@@ -60,11 +60,7 @@ function HomePage() {
                 category: dish.category,
                 image: dish.imageUrl,
               }}
-              onAdd={() => setSelectedDish({
-                ...dish,
-                price: dish.price,
-                image: dish.imageUrl
-              })}
+              onAdd={() => setSelectedDish(dish)}
             />
           ))
         ) : (

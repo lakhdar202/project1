@@ -43,7 +43,7 @@ export function KitchenDashboard() {
 
                             <div className="p-4 space-y-4">
                                 <ul className="space-y-3">
-                                    {order.items.map((item: any, idx: number) => (
+                                    {order.items.map((item, idx) => (
                                         <li key={idx} className="flex justify-between items-start">
                                             <div className="flex gap-2">
                                                 <span className="font-bold bg-gray-100 px-2 py-0.5 rounded text-gray-800 h-fit">
