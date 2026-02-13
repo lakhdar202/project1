@@ -1,0 +1,23 @@
+
+# Suivi du Projet ViteFait
+
+## Phase 1 : Architecture et Données (En cours)
+- [x] Initialisation du projet (Vite + React + TypeScript)
+- [ ] Installation de Tailwind CSS
+- [ ] Configuration de Convex (Schéma, Seed)
+- [ ] Authentification
+
+## Phase 2 : Développement Frontend
+- [ ] Layout & Navigation
+- [ ] Composants UI
+- [ ] Intégration Données Temps Réel
+
+## Phase 3 : Gestion Panier & Commandes
+- [ ] State Management (Zustand)
+- [ ] Calculateur de Prix
+- [ ] Mutation de Commande
+
+## Phase 4 : Dashboard & Déploiement
+- [ ] Interface Cuisine
+- [ ] Optimisation
+- [ ] Déploiement Vercel

@@ -1,0 +1,1 @@
+read the plan.md file, analyze the project and the current prog.txt info, and continue with the most important task in the plan.md, finish it, verify it, update prog.txt, and then commit and push your changes. ONLY DO ONE TASK AND VERIFY IT END TO END.
