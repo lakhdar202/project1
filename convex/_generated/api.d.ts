@@ -8,6 +8,7 @@
  * @module
  */
 
+import type * as dishes from "../dishes.js";
 import type * as seed from "../seed.js";
 
 import type {
@@ -17,6 +18,7 @@ import type {
 } from "convex/server";
 
 declare const fullApi: ApiFromModules<{
+  dishes: typeof dishes;
   seed: typeof seed;
 }>;
 
