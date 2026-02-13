@@ -5,6 +5,8 @@ import { Layout } from './components/Layout';
 import { ProductCard } from './components/ProductCard';
 import { CustomizerModal } from './components/CustomizerModal';
 import { useCartStore } from './store/cartStore';
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { KitchenDashboard } from './components/KitchenDashboard';
 
 interface Dish {
   _id: string;
@@ -16,7 +18,7 @@ interface Dish {
   available: boolean;
 }
 
-function App() {
+function HomePage() {
   const dishes = useQuery(api.dishes.get) as Dish[] | undefined;
   const [selectedDish, setSelectedDish] = useState<any>(null);
   const addItem = useCartStore((state) => state.addItem);
@@ -76,6 +78,17 @@ function App() {
         />
       )}
     </Layout>
+  );
+}
+
+function App() {
+  return (
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<HomePage />} />
+        <Route path="/kitchen" element={<KitchenDashboard />} />
+      </Routes>
+    </BrowserRouter>
   );
 }
 

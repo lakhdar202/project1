@@ -18,6 +18,6 @@
 - [x] Mutation de Commande
 
 ## Phase 4 : Dashboard & Déploiement
-- [ ] Interface Cuisine
+- [x] Interface Cuisine
 - [ ] Optimisation
 - [ ] Déploiement Vercel

@@ -17,6 +17,7 @@ export default defineSchema({
         items: v.array(
             v.object({
                 dishId: v.id("dishes"),
+                name: v.optional(v.string()),
                 quantity: v.number(),
                 options: v.array(v.string()),
             })

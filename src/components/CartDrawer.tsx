@@ -26,6 +26,7 @@ export function CartDrawer({ isOpen, onClose }: CartDrawerProps) {
             await createOrder({
                 items: items.map(item => ({
                     dishId: item.dishId as any,
+                    name: item.name,
                     quantity: item.quantity,
                     options: item.options
                 })),
