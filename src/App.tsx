@@ -4,6 +4,7 @@ import { api } from '../convex/_generated/api';
 import { Layout } from './components/Layout';
 import { ProductCard } from './components/ProductCard';
 import { CustomizerModal } from './components/CustomizerModal';
+import { useCartStore } from './store/cartStore';
 
 interface Dish {
   _id: string;
@@ -18,10 +19,20 @@ interface Dish {
 function App() {
   const dishes = useQuery(api.dishes.get) as Dish[] | undefined;
   const [selectedDish, setSelectedDish] = useState<any>(null);
+  const addItem = useCartStore((state) => state.addItem);
 
-  const handleCustomization = (options: string[]) => {
-    console.log("Commande validée pour", selectedDish?.name, "avec options:", options);
-    setSelectedDish(null);
+  const handleCustomization = (options: string[], finalPrice: number) => {
+    if (selectedDish) {
+      addItem({
+        dishId: selectedDish._id,
+        name: selectedDish.name,
+        price: finalPrice,
+        quantity: 1,
+        options: options,
+        image: selectedDish.imageUrl
+      });
+      setSelectedDish(null);
+    }
   };
 
   const formatPrice = (priceInCents: number) => {
@@ -44,7 +55,7 @@ function App() {
               }}
               onAdd={() => setSelectedDish({
                 ...dish,
-                price: formatPrice(dish.price),
+                price: dish.price,
                 image: dish.imageUrl
               })}
             />

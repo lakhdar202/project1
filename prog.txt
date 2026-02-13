@@ -13,9 +13,9 @@
 - [x] Intégration Données Temps Réel
 
 ## Phase 3 : Gestion Panier & Commandes
-- [ ] State Management (Zustand)
-- [ ] Calculateur de Prix
-- [ ] Mutation de Commande
+- [x] State Management (Zustand)
+- [x] Calculateur de Prix
+- [x] Mutation de Commande
 
 ## Phase 4 : Dashboard & Déploiement
 - [ ] Interface Cuisine

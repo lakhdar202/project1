@@ -1,9 +1,15 @@
 
 import { ShoppingBasket, Menu, User } from 'lucide-react';
 import { useState, useEffect } from 'react';
+import { useCartStore } from '../store/cartStore';
+
+import { CartDrawer } from './CartDrawer';
 
 export function Header() {
+    const items = useCartStore((state) => state.items);
+    const itemCount = items.reduce((acc, item) => acc + item.quantity, 0);
     const [isScrolled, setIsScrolled] = useState(false);
+    const [isCartOpen, setIsCartOpen] = useState(false);
 
     useEffect(() => {
         const handleScroll = () => {
@@ -33,15 +39,21 @@ export function Header() {
                         <User className="w-6 h-6 text-gray-700" />
                     </button>
                     <div className="relative">
-                        <button className="p-2 bg-orange-100/50 hover:bg-orange-100 text-orange-600 rounded-full transition-colors">
+                        <button
+                            onClick={() => setIsCartOpen(true)}
+                            className="p-2 bg-orange-100/50 hover:bg-orange-100 text-orange-600 rounded-full transition-colors"
+                        >
                             <ShoppingBasket className="w-6 h-6" />
                         </button>
-                        <span className="absolute -top-1 -right-1 flex h-5 w-5 items-center justify-center rounded-full bg-red-500 text-[10px] font-bold text-white shadow-sm ring-2 ring-white">
-                            0
-                        </span>
+                        {itemCount > 0 && (
+                            <span className="absolute -top-1 -right-1 flex h-5 w-5 items-center justify-center rounded-full bg-red-500 text-[10px] font-bold text-white shadow-sm ring-2 ring-white">
+                                {itemCount}
+                            </span>
+                        )}
                     </div>
                 </div>
             </div>
+            <CartDrawer isOpen={isCartOpen} onClose={() => setIsCartOpen(false)} />
         </header>
     );
 }

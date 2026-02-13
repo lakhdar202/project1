@@ -9,6 +9,7 @@
  */
 
 import type * as dishes from "../dishes.js";
+import type * as orders from "../orders.js";
 import type * as seed from "../seed.js";
 
 import type {
@@ -19,6 +20,7 @@ import type {
 
 declare const fullApi: ApiFromModules<{
   dishes: typeof dishes;
+  orders: typeof orders;
   seed: typeof seed;
 }>;
 
