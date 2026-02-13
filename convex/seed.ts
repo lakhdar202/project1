@@ -24,7 +24,7 @@ export const seed = mutation({
             price: 850, // 8.50€
             categoryId: burgersId,
             available: true,
-            imageUrl: "/images/cheeseburger.jpg",
+            imageUrl: "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=500&q=80",
         });
 
         await ctx.db.insert("dishes", {
@@ -33,7 +33,7 @@ export const seed = mutation({
             price: 1100, // 11.00€
             categoryId: burgersId,
             available: true,
-            imageUrl: "/images/baconburger.jpg",
+            imageUrl: "https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?auto=format&fit=crop&w=500&q=80",
         });
 
         // Tacos
@@ -43,7 +43,7 @@ export const seed = mutation({
             price: 950, // 9.50€
             categoryId: tacosId,
             available: true,
-            imageUrl: "/images/tacos2.jpg",
+            imageUrl: "https://images.unsplash.com/photo-1613514785940-daed07799d9b?auto=format&fit=crop&w=500&q=80",
         });
 
         await ctx.db.insert("dishes", {
@@ -52,7 +52,7 @@ export const seed = mutation({
             price: 1250, // 12.50€
             categoryId: tacosId,
             available: true,
-            imageUrl: "/images/tacos3.jpg",
+            imageUrl: "https://images.unsplash.com/photo-1552332386-f8dd00dc2f85?auto=format&fit=crop&w=500&q=80",
         });
 
         // Pizzas
@@ -62,7 +62,7 @@ export const seed = mutation({
             price: 900, // 9.00€
             categoryId: pizzasId,
             available: true,
-            imageUrl: "/images/margherita.jpg",
+            imageUrl: "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=500&q=80",
         });
 
         await ctx.db.insert("dishes", {
@@ -71,7 +71,7 @@ export const seed = mutation({
             price: 1050, // 10.50€
             categoryId: pizzasId,
             available: true,
-            imageUrl: "/images/reine.jpg",
+            imageUrl: "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=500&q=80",
         });
 
         console.log("Database seeded successfully!");

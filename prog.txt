@@ -19,5 +19,5 @@
 
 ## Phase 4 : Dashboard & Déploiement
 - [x] Interface Cuisine
-- [ ] Optimisation
+- [x] Optimisation
 - [ ] Déploiement Vercel

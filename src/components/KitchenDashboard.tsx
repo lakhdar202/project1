@@ -1,6 +1,7 @@
 import { useQuery, useMutation } from "convex/react";
 import { api } from "../../convex/_generated/api";
 import { Check, Clock } from "lucide-react";
+import { Helmet } from "react-helmet-async";
 
 export function KitchenDashboard() {
     const pendingOrders = useQuery(api.orders.getPending);
@@ -16,6 +17,10 @@ export function KitchenDashboard() {
 
     return (
         <div className="min-h-screen bg-gray-50 p-6">
+            <Helmet>
+                <title>Cuisine - ViteFait</title>
+                <meta name="robots" content="noindex" />
+            </Helmet>
             <h1 className="text-3xl font-bold mb-6 text-gray-800 flex items-center gap-3">
                 <span className="text-4xl">👨‍🍳</span> Cuisine - Commandes en cours
             </h1>

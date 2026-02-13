@@ -3,11 +3,14 @@ import { createRoot } from 'react-dom/client'
 import './index.css'
 import App from './App.tsx'
 import { ConvexClientProvider } from './ConvexClientProvider.tsx'
+import { HelmetProvider } from 'react-helmet-async';
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <ConvexClientProvider>
-      <App />
-    </ConvexClientProvider>
+    <HelmetProvider>
+      <ConvexClientProvider>
+        <App />
+      </ConvexClientProvider>
+    </HelmetProvider>
   </StrictMode>,
 )

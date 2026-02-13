@@ -7,6 +7,7 @@ import { CustomizerModal } from './components/CustomizerModal';
 import { useCartStore } from './store/cartStore';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import { KitchenDashboard } from './components/KitchenDashboard';
+import { Helmet } from 'react-helmet-async';
 
 interface Dish {
   _id: string;
@@ -43,6 +44,10 @@ function HomePage() {
 
   return (
     <Layout>
+      <Helmet>
+        <title>ViteFait - Commandez vos Burgers & Tacos en ligne</title>
+        <meta name="description" content="Les meilleurs burgers et tacos de la ville, livrés chez vous en quelques minutes." />
+      </Helmet>
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
         {dishes ? (
           dishes.map((dish) => (
