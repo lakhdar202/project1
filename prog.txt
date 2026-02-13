@@ -8,7 +8,7 @@
 - [ ] Authentification
 
 ## Phase 2 : Développement Frontend
-- [ ] Layout & Navigation
+- [x] Layout & Navigation
 - [ ] Composants UI
 - [ ] Intégration Données Temps Réel
 
